@@ -1,0 +1,23 @@
+{
+  "id": "queens", "name": "纽约 · 皇后区", "zone": "America/New_York",
+  "entry": "queens.home", "aliases": ["纽约","皇后区","纽約","queens","new york","纽约市"],
+  "places": [
+    {
+      "id": "queens.home", "name": "小公寓", "aliases": ["公寓","家","屋里","apartment","home","inside"],
+      "sound": "pipes", "scene": "暖气管轻轻敲了三下。门外，有人正在翻找钥匙。",
+      "exits": { "出门去楼道": "queens.hall" }
+    },
+    {
+      "id": "queens.hall", "name": "公共楼道", "aliases": ["出门","楼道","走廊","下楼","hallway","hall","outside","downstairs","step out","go out"],
+      "sound": "steps", "scene": "脚步声沿着楼梯往下绕，街角传来一声门铃。",
+      "exits": { "回公寓": "queens.home", "去街角店": "queens.shop" },
+      "person": { "name": "Shelly", "hours": [7, 10], "lang": "en-US" }
+    },
+    {
+      "id": "queens.shop", "name": "街角店", "aliases": ["街角","小店","商店","便利店","shop","store","corner"],
+      "sound": "bell", "scene": "玻璃门上的铃铛响了。店员身旁的录音机里，第一班车刚刚开过。",
+      "exits": { "回楼道": "queens.hall" },
+      "person": { "name": "Jo", "hours": [6, 22], "lang": "en-US" }
+    }
+  ]
+}

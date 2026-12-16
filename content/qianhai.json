@@ -1,0 +1,22 @@
+{
+  "id": "qianhai", "name": "深圳 · 前海", "zone": "Asia/Shanghai",
+  "entry": "qianhai.metro", "aliases": ["深圳","前海","qianhai","qian hai","shenzhen","shen zhen"],
+  "places": [
+    {
+      "id": "qianhai.metro", "name": "地铁口", "aliases": ["地铁","车站","metro","station","subway"],
+      "sound": "metro", "scene": "闸机的提示音在背后渐渐消失。海风从出口吹进来。",
+      "exits": { "出站到广场": "qianhai.square" }
+    },
+    {
+      "id": "qianhai.square", "name": "海风广场", "aliases": ["广场","出站","出口","square","plaza","exit"],
+      "sound": "wind", "scene": "一阵风掀起了放映海报的一角。广场另一边传来磨豆机的声音。",
+      "exits": { "去咖啡馆": "qianhai.cafe", "回地铁口": "qianhai.metro" }
+    },
+    {
+      "id": "qianhai.cafe", "name": "海边咖啡馆", "aliases": ["咖啡","cafe","café","coffee"],
+      "sound": "grinder", "scene": "磨豆机停了。靠窗的桌上摆着一对旧音箱。",
+      "exits": { "回广场": "qianhai.square" },
+      "person": { "name": "阿岚", "hours": [8, 21], "lang": "zh-CN" }
+    }
+  ]
+}

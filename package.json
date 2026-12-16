@@ -1,0 +1,13 @@
+{
+  "name": "through-your-word",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "export": "node src/export.js",
+    "test": "node test/world.test.js",
+    "check": "node src/check.js"
+  }
+}
