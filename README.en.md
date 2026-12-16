@@ -2,28 +2,33 @@
 
 **A world for every life. It begins with sound.**
 
-[中文](README.md) · [Quick start](#quick-start) · [World concept (中文)](docs/01-WORLD-CONCEPT.md) · [Build brief (中文)](docs/02-BUILD-BRIEF.md)
+[中文](README.md) · [Contribute](CONTRIBUTING.md#english) · [Propose a world idea](https://github.com/etfromchina/matrix/issues/new?template=world.md) · [Quick start](#quick-start)
 
-It’s eight in the morning in Queens. The radiator knocks three times.
+Matrix is an open world built by its community. **You can create the people who live here, shape the terrain beneath them, build the objects they touch, and propose the laws of their universe.** Together, these form a world model that describes what exists, how things interact, and what changes over time.
 
-“I’ll go downstairs and take a look.”
+Audio is our first way of experiencing that world. Put on headphones, say “I’ll go downstairs,” and step into a place where life is already underway. We call this first experience **Through Your Word**.
 
-Someone’s fumbling for keys in the hallway. Shelly, your neighbor, is late for work. She plans to call the building superintendent tonight. Should she mention your radiator too?
+## How many people does it take to build a pier?
 
-At that same moment, it’s nine in the evening in Qianhai, Shenzhen. In a café by the water, Lan is waiting for a recording. Tomorrow, she wants her audience to hear New York waking up.
+One person sketches the shoreline and the steps. Another describes the tides. Someone works out when the lowest step will flood. Someone else designs a ramp around it. A sound designer brings the waves closer to your feet. Even with no characters present, the pier changes throughout the day.
 
-**What happens tomorrow if you do nothing?**
+**Mute the audio and the tide still rises.** A future map, visual scene, or haptic interface should reflect the same water level, accessible paths, and history.
 
-Shelly still makes the call. If the recording never arrives, Lan finds something else to play. When you return, their lives have moved on.
+| What you can shape | A question to explore |
+| --- | --- |
+| Environments and ecosystems | How do terrain, wind, seasons, and vegetation change a trail? |
+| Physical scenes | How do doors, steps, ramps, and moving objects affect passage, collisions, and the way sound travels? |
+| Laws of the universe | Does gravity vary by region? If two places experience time at different rates, how can a message cross the boundary and still arrive after it was sent? |
+| Life and society | A tide changes the ferry schedule. Who finds out? Who waits for you? |
+| Perception and expression | With your eyes closed, can you tell how long a hallway is, whether a door is open, or where to step next? |
 
-## The idea
+**You can start with a question.** We welcome local knowledge, field observations, physics, architecture, sound design, writing, engineering, and playtesting. [Describe an idea in a few sentences](https://github.com/etfromchina/matrix/issues/new?template=world.md) or [contribute a place, code, or a test](CONTRIBUTING.md#english). No coding experience is required to propose a change.
 
-Matrix is a community-built world you enter by speaking and explore by listening. Its working title is **Through Your Word**. We want you to be able to put on headphones, say something ordinary, and step into a life already in progress.
+## What you can play today
 
-- **Find your way by ear.** The radiator fades behind you. Your footsteps echo in the stairwell. If you get lost, ask “Where am I?”
-- **Give people lives of their own.** A neighbor has a shift to get to. She can decline a request or remember a promise you made yesterday.
-- **Connect distant places through real consequences.** If you hear a Queens bus in a Shenzhen café, someone recorded it, someone sent it, and it arrived in time.
-- **Build one street at a time.** Someone knows how a station echoes. Someone else knows when the bakery opens. Both should be able to contribute.
+The single-player prototype connects six places in Queens, New York and Qianhai, Shenzhen. It tracks local time, character schedules, events while you’re away, and consequences across cities. You can add places with JSON. New rules still require engine changes. Tides, physical simulation, and configurable laws are proposals. Each player has a personal save, with no live multiplayer yet.
+
+At eight in the morning in Queens, Shelly plans to report a broken radiator. It’s already nine in the evening in Shenzhen, where Lan is waiting for a recording of New York waking up. Even if you do nothing, Shelly will make the call and Lan will choose a program for tomorrow’s screening.
 
 ## Quick start
 
@@ -78,6 +83,8 @@ From the square, say “Go to the pier” and then “Back to the square.” The
 
 - **Playtesting.** The prototype has six places across two cities. We want first-time players to try both routes with their eyes closed and tell us where they get lost, misheard, or kept waiting. Open-ended dialogue, interruption and clarification are future work.
 - **Privacy.** Progress stays in the current browser. There is no shared multiplayer state. The app does not save raw speech or transcripts. Your browser or operating system may use online services for recognition or speech synthesis.
-- **Contributing.** Web Audio synthesizes the soundscapes and the in-story tape. We want people to contribute sounds, characters and neighborhoods independently. Use only material you have rights to share, document its origin and license, and exclude private conversations and personal information. Project licensing is still undecided.
+- **Contributing.** Web Audio synthesizes the soundscapes and the in-story tape. Use only material you have rights to share, document its origin and license, and exclude private conversations and personal information. Project licensing is still undecided.
 
 Run `npm run export` to build `dist/matrix.html`. Browsers may restrict storage or microphone access in local files. Use the local server for voice testing.
+
+[World model and examples](docs/03-WORLD-MODEL.md#english) · [Original concept (中文)](docs/01-WORLD-CONCEPT.md) · [Prototype brief (中文)](docs/02-BUILD-BRIEF.md)

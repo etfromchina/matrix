@@ -1,5 +1,7 @@
 # Through Your Word｜产品概念 v0.1
 
+> 这份文档记录了第一版双城语音体验的构想。Matrix 的共创范围还包括环境、物理场景与宇宙规则，详见[世界模型与共创示例](03-WORLD-MODEL.md)。
+
 > So, we can start from a small thing, but it’s going to be a big one.
 
 ## 一句话
